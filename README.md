@@ -1,7 +1,6 @@
 # Fictional Erotica / 虚构情色
 
 ![version](https://img.shields.io/badge/version-v1.2.4-7c3aed)
-![license](https://img.shields.io/badge/license-MIT-2563eb)
 ![languages](https://img.shields.io/badge/languages-English%20%7C%20中文-0f766e)
 ![portable](https://img.shields.io/badge/portable-ChatGPT%20%7C%20Codex%20%7C%20Claude-b45309)
 
@@ -238,7 +237,6 @@ Any model that can follow Markdown instructions can use the skill. Ask it to rea
 
 ## Runtime Design / 运行时设计
 
-The inner skill uses progressive disclosure:
 
 - `SKILL.md` contains the core contract, routing, controls, scene movement, and final audit;
 - `craft-controls.md` handles detailed scene construction and revision;
@@ -257,11 +255,10 @@ The inner skill uses progressive disclosure:
 ```text
 fictional-erotica/
 ├── README.md
-├── LICENSE
+
 ├── CHANGELOG.md
 ├── UPSTREAM.md
 ├── tests/
-│   ├── scoring-rubric.md
 │   ├── core/
 │   └── extended/
 └── fictional-erotica/
@@ -281,10 +278,10 @@ The repository separates core architectural regressions from extended cases. Pre
 
 测试集将核心架构回归与扩展案例分开。测试时应保存原始输出、模型标识、日期与参数。生成模型的自评只算调试，不算外部验证。
 
-## Scope And License / 范围与许可
+## Scope / 范围
 
 This project is for adult users working in fictional literary space.
 
 本项目面向在虚构文学空间中创作的成年用户。
 
-MIT. See [LICENSE](LICENSE). Upstream provenance is documented in [UPSTREAM.md](UPSTREAM.md).
+Upstream provenance is documented in [UPSTREAM.md](UPSTREAM.md).
