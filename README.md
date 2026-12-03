@@ -238,6 +238,8 @@ Any model that can follow Markdown instructions can use the skill. Ask it to rea
 ## Runtime Design / 运行时设计
 
 
+The inner skill uses progressive disclosure:
+
 - `SKILL.md` contains the core contract, routing, controls, scene movement, and final audit;
 - `craft-controls.md` handles detailed scene construction and revision;
 - `persona-and-continuity.md` handles personae, bodies, groups, relationship edges, and cross-scene state;
@@ -259,6 +261,7 @@ fictional-erotica/
 ├── CHANGELOG.md
 ├── UPSTREAM.md
 ├── tests/
+│   ├── scoring-rubric.md
 │   ├── core/
 │   └── extended/
 └── fictional-erotica/
